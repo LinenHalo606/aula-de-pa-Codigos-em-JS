@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Código 2</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div id="cabecalho">
+        <header>
+            <h1 id="titulo-header">
+                Tarefa Fluxograma em JS
+            </h1>
+            <h3 style="text-align: center; margin-bottom: 6px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;letter-spacing: 0.5px;">
+                Código 2
+            </h3>
+            <hr>
+            <div id="codigos-header">
+                <a href="../index.html" class="outros-codigos">Código 1</a>
+                <a href="codigo3.html" class="outros-codigos">Código 3</a>
+                <a href="codigo4.html" class="outros-codigos">Código 4</a>
+                <a href="codigo5.html" class="outros-codigos">Código 5</a>
+                <a href="codigo6.html" class="outros-codigos">Código 6</a> 
+            </div>
+        </header>
+    </div>
+    <div id="corpo-codigo2">
+        <div id="div-operacoes">
+            <input type="number" placeholder="insira o primeiro número: " class="input-num" id="input1">
+            <input type="number" placeholder="Insira o segundo número: " class="input-num" id="input2">
+            <input type="number" placeholder="Insira o terceiro número: " class="input-num" id="input3">
+            <input type="number" placeholder="insira o quarto número: " class="input-num" id="input4">
+        </div>
+
+        <div id="div-botoes-operacoes">
+            <input type="button" value="Multiplicar" id="button-multiplicar" onclick="Multiplicar()">
+            <input type="button" value="Somar" id="button-somar" onclick="Somar()">
+            <input type="button" value="Subtrair" id="button-subtrair" onclick="Subtrair()">
+            <input type="button" value="Potência" id="button-expoente" onclick="Expoente()">
+        </div>
+
+        <div id="div-resultado-operacoes">
+            <div class="div-multiplicar-result">
+                <h1 style="text-align: center;">Multiplicar</h1>
+                <hr>
+                <p id="resultado-multiplicar"></p>
+            </div>
+            <div class="div-multiplicar-result">
+                <h1 style="text-align: center;">Somar</h1>
+                <hr>
+                <p id="resultado-somar"></p>
+            </div>
+            <div class="div-multiplicar-result">
+                <h1 style="text-align: center;">Subtrair</h1>
+                <hr>
+                <p id="resultado-subtrair"></p>
+            </div>
+            <div class="div-multiplicar-result">
+                <h1 style="text-align: center;">Expoente</h1>
+                <hr>
+                <p id="resultado-potenciacao"></p>
+            </div>
+        </div>
+    </div>
+    <script src="../JS/segundo-codigo.js"></script>
+</body>
+</html>

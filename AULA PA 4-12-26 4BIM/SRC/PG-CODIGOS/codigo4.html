@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div id="cabecalho">
+        <header>
+            <h1 id="titulo-header">
+                Tarefa Fluxograma em JS
+            </h1>
+            <h3 style="text-align: center; margin-bottom: 6px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;letter-spacing: 0.5px;">
+                Código 4
+            </h3>
+            <hr>
+            <div id="codigos-header">
+                <a href="../index.html" class="outros-codigos">Código 1</a>
+                <a href="codigo2.html" class="outros-codigos">Código 2</a>
+                <a href="codigo3.html" class="outros-codigos">Código 3</a>
+                <a href="codigo5.html" class="outros-codigos">Código 5</a>
+                <a href="codigo6.html" class="outros-codigos">Código 6</a> 
+            </div>
+        </header>
+    </div>
+    <div id="corpo-codigo4">
+        <div>
+            <input type="number" placeholder="Insira seu salário bruto: " id="salario-bruto">
+            <input type="number" placeholder="Insira dependentes em seu nome: " id="dependentes">
+        </div>
+        <div id="div-button">
+            <input type="button" value="Verificar Salário" id="verificar-salario" onclick="VerificaSalario()">
+            <input type="button" value="Verificar Benefício" id="calcular-beneficio" onclick="CalculaBeneficio()">
+        </div>
+        <div id="exibir-resultado-SF">
+            <h1 style="text-align: center;">Salário família</h1>
+            <hr>
+            <p id="SF-resultado"></p>
+        </div>
+    </div>
+    <script src="../JS/quarto-codigo.js"></script>
+</body>
+</html>

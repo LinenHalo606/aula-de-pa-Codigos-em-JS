@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div id="cabecalho">
+        <header>
+            <h1 id="titulo-header">
+                Tarefa Fluxograma em JS
+            </h1>
+            <h3 style="text-align: center; margin-bottom: 6px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;letter-spacing: 0.5px;">
+                Código 5
+            </h3>
+            <hr>
+            <div id="codigos-header">
+                <a href="../index.html" class="outros-codigos">Código 1</a>
+                <a href="codigo2.html" class="outros-codigos">Código 2</a>
+                <a href="codigo3.html" class="outros-codigos">Código 3</a>
+                <a href="codigo4.html" class="outros-codigos">Código 4</a>
+                <a href="codigo6.html" class="outros-codigos">Código 6</a> 
+            </div>
+        </header>
+    </div>
+    <div id="corpo-codigo5">
+        <div id="div-label">
+            <label>
+                <h3 style="text-align: center; margin-bottom: 10px;">Tipo de cliente</h3>
+                <hr>
+                <input type="checkbox" id="cliente-vip"> Sou cliente VIP!
+                <input type="checkbox" id="cliente-normal">Sou cliente normal
+            </label>
+        </div>
+        <input type="number" placeholder="Valor da compra: " id="valor-compra">
+        <input type="button" value="Verificar desconto" id="button-desconto" onclick="desconto()">
+        <input type="button" value="Comprar" id="button-comprar" onclick="Comprar()">
+    </div>
+<script src="../JS/quinto-codigo.js"></script>
+</body>
+</html>
